@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Headphones } from "lucide-react";
 import { CtaLink } from "@/components/CtaLink";
+import { company } from "@/data/company";
 
 export function Header() {
   return (
@@ -9,7 +10,7 @@ export function Header() {
         <Link
           href="/"
           className="logo"
-          aria-label="Página inicial da Consultoria Azul"
+          aria-label={`Página inicial da ${company.fantasyName}`}
         >
           <span className="logo-icon" aria-hidden="true">
             <Headphones />
@@ -18,9 +19,9 @@ export function Header() {
         </Link>
 
         <nav className="header-nav" aria-label="Navegação principal">
-          <Link href="#diferenciais">Diferenciais</Link>
-          <Link href="#processo">Como funciona</Link>
-          <Link href="#depoimentos">Depoimentos</Link>
+          <Link href="/#diferenciais">Diferenciais</Link>
+          <Link href="/#processo">Como funciona</Link>
+          <Link href="/#depoimentos">Depoimentos</Link>
         </nav>
 
         <CtaLink

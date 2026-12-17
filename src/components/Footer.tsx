@@ -1,12 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
+import { company } from "@/data/company";
 
 export function Footer() {
   return (
     <footer className="footer">
       <div className="container">
         <div className="footer-content">
-          <Link href="/" className="footer-logo" aria-label="Página inicial da Consultoria Azul">
+          <Link href="/" className="footer-logo" aria-label={`Página inicial da ${company.fantasyName}`}>
             Consultoria<span>Azul</span>
           </Link>
 
@@ -18,35 +19,31 @@ export function Footer() {
             <div className="footer-company-grid">
               <div>
                 <strong>CNPJ</strong>
-                <span>52.856.160/0001-30</span>
+                <span>{company.cnpj}</span>
               </div>
 
               <div>
-                <strong>CRC</strong>
-  
-                <span>GO-004472/O</span>
+                <strong>{company.registrationLabel}</strong>
+                <span>{company.registration}</span>
               </div>
 
               <div>
                 <strong>Razão Social</strong>
-                <span>Braganholo e Ventura Contabilidade e Assessoria LTDA</span>
+                <span>{company.legalName}</span>
               </div>
 
               <div>
                 <strong>Endereço</strong>
                 <address>
-                  Rua Guavira Oeste Esq. C/Rua Marte Sul, 134<br />
-                  Quadra 27 Lote 09<br />
-                  Centro - Chapadão do Céu - Goiás<br />
-                  CEP: 75875-023
+                  {company.address.map((line) => (
+                    <span key={line}>{line}</span>
+                  ))}
                 </address>
               </div>
 
               <div>
                 <strong>E-mail</strong>
-                <a href="mailto:suporte@braganholoeventuraltda.com">
-                  suporte@braganholoeventuraltda.com
-                </a>
+                <a href={`mailto:${company.email}`}>{company.email}</a>
               </div>
             </div>
           </div>
@@ -59,8 +56,7 @@ export function Footer() {
 
         <div className="footer-bottom">
           <p>
-            © 2026 Braganholo e Ventura Contabilidade e Assessoria LTDA. Todos os direitos
-            reservados.
+            © 2026 {company.legalName}. Todos os direitos reservados.
           </p>
 
           <div className="footer-links">

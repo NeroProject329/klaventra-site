@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
+import { company } from "@/data/company";
 
 type LegalSection = {
   title: string;
@@ -29,9 +30,29 @@ export function LegalPage({ title, sections }: LegalPageProps) {
         </Link>
 
         <div className="policy-header">
+          <span className="policy-eyebrow">Informações legais</span>
           <h1>{title}</h1>
           <p className="policy-date">Última atualização: {currentDateBR()}</p>
         </div>
+
+        <aside className="legal-company-card" aria-label="Identificação da empresa">
+          <div>
+            <strong>Nome fantasia</strong>
+            <span>{company.fantasyName}</span>
+          </div>
+          <div>
+            <strong>Razão Social</strong>
+            <span>{company.legalName}</span>
+          </div>
+          <div>
+            <strong>CNPJ</strong>
+            <span>{company.cnpj}</span>
+          </div>
+          <div>
+            <strong>{company.registrationLabel}</strong>
+            <span>{company.registration}</span>
+          </div>
+        </aside>
 
         <div className="policy-content">
           {sections.map((section) => (
