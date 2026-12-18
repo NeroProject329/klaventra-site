@@ -137,7 +137,7 @@ function Hero() {
         <div className="hero-content">
           <p className="hero-kicker">Atendimento online e personalizado</p>
           <h2>
-            Descubra as <strong>condições</strong> disponíveis e encontre opções para você.
+            Descontos de até <strong>98%</strong>. Fique hoje mesmo no azul. 
           </h2>
           <p className="hero-description">
             Receba uma análise individual e conheça as alternativas disponíveis para a sua situação.
