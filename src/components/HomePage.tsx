@@ -135,19 +135,15 @@ function Hero() {
     <section className="hero">
       <div className="container">
         <div className="hero-content">
-          <p className="hero-kicker">Atendimento online e personalizado</p>
           <h2>
             Descontos de até <strong>98%</strong>. Fique hoje mesmo no azul. 
           </h2>
-          <p className="hero-description">
-            Receba uma análise individual e conheça as alternativas disponíveis para a sua situação.
-          </p>
           <CtaLink
             href="#"
             className="btn-primary"
             message="Olá, gostaria de consultar minhas ofertas disponíveis!"
           >
-            Consultar agora
+            Consultar agora Grátis
           </CtaLink>
         </div>
         <div className="hero-image">
