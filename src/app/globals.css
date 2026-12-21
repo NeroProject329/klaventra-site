@@ -2808,7 +2808,7 @@ body {
 
 .hero-content h2 strong {
   color: #ffd84d;
-  text-shadow: none;
+  text-shadow: 0 0 0.18em rgba(255, 223, 109, 0.7), 0 0 0.45em rgba(255, 181, 46, 0.46);
 }
 
 .hero-content .hero-description {
@@ -2849,7 +2849,7 @@ body {
   object-fit: contain;
   object-position: bottom center;
   border-radius: 0;
-  filter: drop-shadow(-22px 22px 22px rgba(77, 5, 35, 0.2));
+  filter: drop-shadow(0 0 8px rgba(246, 139, 199, 0.76)) drop-shadow(0 0 22px rgba(239, 67, 158, 0.55)) drop-shadow(-22px 22px 22px rgba(77, 5, 35, 0.2));
 }
 
 .hero .btn-primary {
