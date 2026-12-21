@@ -15,7 +15,7 @@ export function Header() {
           <span className="logo-icon" aria-hidden="true">
             <Headphones />
           </span>
-          <span>Consultoria <strong>Azul</strong></span>
+          <span>Contabilidade & <strong>Assessoria</strong></span>
         </Link>
 
         <nav className="header-nav" aria-label="Navegação principal">
